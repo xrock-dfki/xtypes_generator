@@ -1,10 +1,3 @@
-## CI Status
-
-| Operating System | Build Status                                                                                  |
-|------------------|-----------------------------------------------------------------------------------------------|
-| Ubuntu (x64)     | [![CI Status](https://github.com/dfki-ric/xtypes_generator/actions/workflows/ci.yml/badge.svg)](https://github.com/dfki-ric/xtypes_generator/actions) |
-
-
 ## Installation
 
 Follow the instructions to install the project.
